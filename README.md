@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Neeraj Krishna
+# 👋 Hi, I'm Neeraj Krishna J N
 
 ### 🔐 Cybersecurity Enthusiast | Aspiring Penetration Tester
 
